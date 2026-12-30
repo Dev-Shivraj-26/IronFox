@@ -2,6 +2,25 @@
 <androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
  xmlns:app="http://schemas.android.com/apk/res-auto">
 
+<!-- Bhoomi navigation -->
+  <androidx.preference.PreferenceCategory
+    android:layout="@layout/preference_category_no_icon_style"
+    android:selectable="false"
+    android:title="@string/if_title"
+    app:iconSpaceReserved="false">
+    <androidx.preference.SwitchPreference
+      android:defaultValue="false"
+      android:key="@string/pref_key_bhoomi_bottom_toolbar"
+      android:summary="@string/preference_bhoomi_bottom_toolbar_summary"
+      android:title="@string/preference_bhoomi_bottom_toolbar"
+      app:iconSpaceReserved="false" />
+    <androidx.preference.SwitchPreference
+      android:defaultValue="true"
+      android:key="@string/pref_key_bhoomi_pull_to_refresh"
+      android:title="@string/preference_bhoomi_pull_to_refresh"
+      app:iconSpaceReserved="false" />
+  </androidx.preference.PreferenceCategory>
+
 <!-- Media autoplay -->
   <androidx.preference.PreferenceCategory
     android:layout="@layout/preference_category_no_icon_style"

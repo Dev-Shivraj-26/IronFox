@@ -2,12 +2,16 @@
 <resources>
   <string name="restart_required_summary">इस सेटिंग को बदलने से आपका ब्राउज़र पुनः आरंभ हो जाएगा</string>
   <string name="unsupported_summary">यह सेटिंग अनुशंसित या समर्थित नहीं है। सावधानी से आगे बढ़ें।</string>
-  <string name="if_preferences">IronFox सेटिंग्स</string>
+  <string name="if_title">भूमि</string>
+  <string name="if_preferences">भूमि सेटिंग्स</string>
   <string name="if_preferences_misc">अधिक</string>
   <string name="if_preferences_privacy">गोपनीयता</string>
   <string name="if_preferences_privacy_security">गोपनीयता और सुरक्षा</string>
   <string name="if_preferences_secret">गुप्त सेटिंग्स</string>
   <string name="if_preferences_security">सुरक्षा</string>
+  <string name="preference_bhoomi_bottom_toolbar">नीचे टूलबार इस्तेमाल करें</string>
+  <string name="preference_bhoomi_bottom_toolbar_summary">एड्रेस बार और ब्राउज़र नियंत्रण नीचे रखें। इसे बंद करने पर टूलबार ऊपर रहेगा।</string>
+  <string name="preference_bhoomi_pull_to_refresh">नीचे खींचकर पेज रीफ़्रेश करें</string>
   <string name="preference_accessibility_enabled">पहुंच-योग्यता सेवाएं सक्षम करें</string>
   <string name="preference_referer_policy">क्रॉस-ओरिजिन रेफ़रर नीति</string>
   <string name="preference_referer_policy_summary">क्रॉस-ओरिजिन रेफ़रर के व्यवहार को कॉन्फ़िगर करें</string>
@@ -43,12 +47,12 @@
   <string name="preference_wasm_enabled">वेब असेंबली (WASM) सक्षम करें</string>
   <string name="preference_webrtc_enabled">WebRTC सक्षम करें</string>
   <string name="preference_xpinstall_enabled">ऐड-ऑन की स्थापना की अनुमति दें</string>
-  <string name="onboarding_if_preferences_title">आयरनफॉक्स को अनुकूलित करें</string>
-  <string name="onboarding_if_preferences_description">आयरनफॉक्स को अपनी पसंद के अनुसार अनुकूलित करें</string>
+  <string name="onboarding_if_preferences_title">भूमि को अनुकूलित करें</string>
+  <string name="onboarding_if_preferences_description">भूमि को अपनी पसंद के अनुसार अनुकूलित करें</string>
   <string name="onboarding_if_preference_doh_caption">बेहतर गोपनीयता और सुरक्षा के लिए DNS-over-HTTPS के साथ अपनी ब्राउज़िंग को सुरक्षित करें।</string>
   <string name="onboarding_install_ublock_title">uBlock Origin स्थापित करें</string>
   <string name="onboarding_install_ublock_caption">सुरक्षित एवं स्वच्छ ब्राउज़िंग अनुभव के लिए विज्ञापनों, ट्रैकर्स और मैलवेयर को ब्लॉक करें।</string>
-  <string name="onboarding_install_ublock_description">uBlock Origin अवांछित सामग्री को ब्लॉक करके आपकी गोपनीयता और सुरक्षा को बढ़ाता है। IronFox, सर्वोत्तम सुरक्षा और प्रदर्शन के लिए क्यूरेटेड फ़िल्टर सूचियों के साथ एक कस्टम uBlock Origin कॉन्फ़िगरेशन का उपयोग करता है।</string>
+  <string name="onboarding_install_ublock_description">uBlock Origin अवांछित सामग्री को ब्लॉक करके आपकी गोपनीयता और सुरक्षा को बढ़ाता है। भूमि, सर्वोत्तम सुरक्षा और प्रदर्शन के लिए चुनी गई फ़िल्टर सूचियों के साथ इसका अनुकूलित कॉन्फ़िगरेशन इस्तेमाल करता है।</string>
   <string name="onboarding_state_installing_ublock">uBlock Origin स्थापित हो रहा है…</string>
   <string name="onboarding_state_installing_ublock_error">uBlock Origin इंस्टॉल करते समय एक त्रुटि हुई: %1$s</string>
   <string name="onboarding_action_retry">पुन: प्रयास करें</string>

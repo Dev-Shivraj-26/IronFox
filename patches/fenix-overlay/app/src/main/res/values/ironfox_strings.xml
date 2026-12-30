@@ -8,13 +8,16 @@
   <string name="unsupported_summary">This setting is NOT recommended or supported. Proceed with caution.</string>
 
   <!-- IronFox Settings -->
-  <string name="if_title" translatable="false">IronFox</string>
-  <string name="if_preferences">IronFox settings</string>
+  <string name="if_title">Bhoomi</string>
+  <string name="if_preferences">Bhoomi settings</string>
   <string name="if_preferences_misc">Miscellaneous</string>
   <string name="if_preferences_privacy">Privacy</string>
   <string name="if_preferences_privacy_security">Privacy and security</string>
   <string name="if_preferences_secret">Secret settings</string>
   <string name="if_preferences_security">Security</string>
+  <string name="preference_bhoomi_bottom_toolbar">Use bottom toolbar</string>
+  <string name="preference_bhoomi_bottom_toolbar_summary">Place the address bar and browser controls at the bottom. Turn this off to use the top-toolbar layout.</string>
+  <string name="preference_bhoomi_pull_to_refresh">Enable pull-to-refresh</string>
 
   <!-- Accessibility services -->
   <string name="preference_accessibility_enabled">Enable accessibility services</string>
@@ -60,7 +63,7 @@
 
   <!-- Media autoplay-->
   <string name="preference_media_autoplay_title">Media autoplay</string>
-  <string name="preference_media_autoplay_description">Control how IronFox blocks media autoplay.</string>
+  <string name="preference_media_autoplay_description">Control how Bhoomi blocks media autoplay.</string>
   <string name="preference_autoplay_policy_sticky">Sticky</string>
   <string name="preference_autoplay_policy_transient">Transient (Default)</string>
   <string name="preference_autoplay_policy_click_to_play">Click-to-play</string>
@@ -82,7 +85,7 @@
   <!-- Safe Browsing -->
   <string name="preference_safe_browsing_enabled">Enable Safe Browsing</string>
   <string name="preference_safe_browsing_enabled_caption">Get real-time protection against dangerous websites, malware, and phishing attempts.</string>
-  <string name="preference_safe_browsing_enabled_description">IronFox’s Safe Browsing functionality is currently provided by Google. IronFox will periodically update the database to ensure users are protected against the latest threats, and upon encountering a potential match, IronFox might submit a partial hash of the suspected URL to Google. Note that IronFox proxies these connections, to prevent your public IP address from being associated with these requests.</string>
+  <string name="preference_safe_browsing_enabled_description">Bhoomi’s Safe Browsing functionality is currently provided by Google. Bhoomi will periodically update the database to ensure users are protected against the latest threats, and upon encountering a potential match, Bhoomi might submit a partial hash of the suspected URL to Google. Note that Bhoomi proxies these connections, to prevent your public IP address from being associated with these requests.</string>
   <string name="preference_safe_browsing_enabled_summary">Provides real-time protection against dangerous websites, malware, and phishing attempts - Changing this setting will restart your browser</string>
 
   <!-- Spoof locale to English -->
@@ -125,12 +128,12 @@
   <string name="preference_webrtc_enabled">Enable WebRTC</string>
 
   <!-- XPInstall -->
-  <string name="extension_failed_to_install_xpinstall_disabled_error">Installation of add-ons is currently disabled. If desired, at the cost of security, you can enable it by navigating to Settings -> IronFox -> IronFox settings -> Security -> Allow installation of add-ons.</string>
+  <string name="extension_failed_to_install_xpinstall_disabled_error">Installation of add-ons is currently disabled. If desired, at the cost of security, you can enable it by navigating to Settings -> Bhoomi -> Bhoomi settings -> Security -> Allow installation of add-ons.</string>
   <string name="preference_xpinstall_enabled">Allow installation of add-ons</string>
 
   <!-- Onboarding - Title and description -->
-  <string name="onboarding_if_preferences_title">Customize IronFox</string>
-  <string name="onboarding_if_preferences_description">Customize IronFox to suit your liking</string>
+  <string name="onboarding_if_preferences_title">Customize Bhoomi</string>
+  <string name="onboarding_if_preferences_description">Customize Bhoomi to suit your liking</string>
 
   <!-- Onboarding - DoH -->
   <string name="onboarding_if_preference_doh_caption">Secure your browsing with DNS-over-HTTPS for enhanced privacy and security.</string>
@@ -139,7 +142,7 @@
   <!-- Onboarding - uBlock Origin -->
   <string name="onboarding_install_ublock_title">Install uBlock Origin</string>
   <string name="onboarding_install_ublock_caption">Block ads, trackers, and malware for a safer, cleaner browsing experience.</string>
-  <string name="onboarding_install_ublock_description">uBlock Origin enhances your privacy and security by blocking unwanted content. IronFox uses a custom uBlock Origin configuration with curated filter lists for optimal protection and performance.</string>
+  <string name="onboarding_install_ublock_description">uBlock Origin enhances your privacy and security by blocking unwanted content. Bhoomi uses a custom uBlock Origin configuration with curated filter lists for optimal protection and performance.</string>
 
   <!-- Onboarding - States -->
   <string name="onboarding_state_installing_ublock">Installing uBlock Origin…</string>
