@@ -1,13 +1,13 @@
-# IronFox Nightly
+# Bhoomi Nightly
 
 set -euo pipefail
 
 . "${IRONFOX_MOZCONFIGS}/branding/common.mozconfig"
 
 ac_add_options --disable-ironfox-release
-ac_add_options --with-app-basename='IronFox Nightly'
-ac_add_options --with-app-name='ironfox-nightly'
+ac_add_options --with-app-basename='Bhoomi Nightly'
+ac_add_options --with-app-name='bhoomi-nightly'
 ac_add_options --with-branding='ironfox/branding/ironfox-nightly'
-export MOZ_APP_BASENAME='IronFox Nightly'
-export MOZ_APP_NAME='ironfox-nightly'
-export MOZ_APP_REMOTINGNAME='ironfox-nightly'
+export MOZ_APP_BASENAME='Bhoomi Nightly'
+export MOZ_APP_NAME='bhoomi-nightly'
+export MOZ_APP_REMOTINGNAME='bhoomi-nightly'

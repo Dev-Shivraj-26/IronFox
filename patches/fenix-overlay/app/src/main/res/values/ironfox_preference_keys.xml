@@ -4,6 +4,8 @@
   <!-- IronFox Settings -->
   <string name="pref_key_if_preferences" translatable="false">pref_key_if_preferences</string>
   <string name="pref_key_if_secret" translatable="false">pref_key_if_secret</string>
+  <string name="pref_key_bhoomi_bottom_toolbar" translatable="false">pref_key_toolbar_bottom</string>
+  <string name="pref_key_bhoomi_pull_to_refresh" translatable="false">pref_key_website_pull_to_refresh</string>
 
   <!-- IronFox onboarding -->
   <string name="pref_key_if_onboarding_completed" translatable="false">pref_key_if_onboarding_completed</string>
